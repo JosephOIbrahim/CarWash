@@ -115,7 +115,7 @@ flowchart TD
 
 | What you see | Try this first |
 |:---|:---|
-| **CarWash isn't in the renderer list** | Restart Houdini, then run the deploy command again |
+| **CarWash isn't in the renderer list** | Close Houdini, run the deploy command again, then open Houdini |
 | **"ComfyUI rejected workflow"** | Read ComfyUI's reply in the Houdini console. A model name or node is usually missing |
 | **A shape mismatch error** | Use `LTX23_video_vae_bf16`, not `taeltx2_3` |
 | **Out of GPU memory** | Close other GPU apps. The model takes about 22 GB |
